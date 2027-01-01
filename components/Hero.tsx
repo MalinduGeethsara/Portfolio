@@ -99,8 +99,7 @@ export default function Hero() {
           </motion.p>
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-6 items-center justify-center md:justify-start pt-6">
             <motion.a
-              href="/MALINDU_GEETHSARA_CV.pdf"
-              download
+              href="https://drive.google.com/uc?export=download&id=1rQpnsq8djU2Ds59xZdekXY7G-pdFTncr"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="group relative overflow-hidden border border-[#00ff99] text-[#00ff99] px-8 py-3.5 rounded-full flex items-center gap-2 font-bold transition-all cursor-pointer shadow-[0_0_20px_rgba(0,255,153,0.15)] hover:shadow-[0_0_30px_rgba(0,255,153,0.4)]"
